@@ -2,6 +2,5 @@ Welcome to the Piggy Plotter wiki! This wiki will help you understand how Piggy 
 
 
 (Pages not yet complete, please bear with me here)
-* [Making Your Own Autonomous](https://github.com/FRC-1902/Piggy-Plotter/wiki/Making-Your-First-Autonomous)
 * [Reading Autonomous Files (*.auto)](https://github.com/FRC-1902/Piggy-Plotter/wiki/Reading-Autonomous-Files-(*.auto))
 
